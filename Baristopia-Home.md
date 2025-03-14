@@ -11,3 +11,7 @@ El proyecto consiste en el desarrollo de una plataforma digital dedicada a la ve
 [Guía de Estilo de Programación](https://github.com/nceballosp/Baristopia/wiki/Guía-de-estilo-de-programación)
 
 [Reglas de Programación](https://github.com/nceballosp/Baristopia/wiki/Reglas-de-programación)
+
+[Funcionalidades Interesantes](https://github.com/nceballosp/Baristopia/wiki/Funcionalidades-Interesantes)
+
+[Pantallazos](https://github.com/nceballosp/Baristopia/wiki/Pantallazos)
