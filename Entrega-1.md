@@ -3,25 +3,28 @@
 ## 2. Modelo Verbal Definido
 
 ### 2.1 Descripción del Proyecto 
-El proyecto consiste en el desarrollo de una plataforma digital dedicada a la venta de café y la creación de recetas personalizadas. Los usuarios podrán registrarse, ingresar productos para la venta, como café instantáneo y empaquetado. También podrán compartir recetas de café con imágenes y descripciones detalladas. La plataforma servirá tanto para las personas que deseen descubrir nuevas recetas como para vendedores que busquen comercializar sus productos.
+El proyecto consiste en el desarrollo de una plataforma digital dedicada a la venta de café y la creación de recetas personalizadas. Los usuarios podrán registrarse, ingresar productos para la venta, como café instantáneo y empaquetado. También podrán compartir recetas de café con imágenes y descripciones detalladas. 
 
 ### 2.2 Alcance
 El proyecto tendrá varias funcionalidades clave:
-
-* Registro e inicio de sesión de usuarios.
-* Publicación y gestión de productos de café (instantáneo y empaquetado).
-* Creación y gestión de recetas personalizadas con descripción e imágenes.
-* Un sistema de búsqueda y filtrado de productos y recetas.
-* Posibilidad de que los usuarios interactúen con recetas (valoraciones, comentarios, favoritos).
-* Panel de administración para gestionar usuarios, productos y recetas.
+- Registro e inicio de sesión de usuarios.
+- Publicación y gestión de productos de café (instantáneo y empaquetado).
+- Creación y gestión de recetas personalizadas con descripción e imágenes.
+- Un sistema de búsqueda y filtrado de productos y recetas.
+- Posibilidad de que los usuarios interactúen con recetas.
+- Panel de administración para gestionar usuarios, productos y recetas.
 
 ### 2.3 Actores Involucrados
+- Usuarios (Clientes y Vendedores)
+- Administradores
 
 ### 2.4 Beneficios
+- Los pequeños vendedores de café podrán ofrecer sus productos sin necesidad de una tienda física.
+- Los usuarios pueden compartir y descubrir recetas.
+- Se crea un espacio donde los usuarios pueden interactuar, comentar y valorar productos y recetas.
 
 ## 3. Diagrama de Clases
 
 ## 4. Diagrama de Arquitectura
 
-## 5. Implementación
 
