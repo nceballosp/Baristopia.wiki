@@ -1,5 +1,5 @@
 ## 1. Logo Equipo
-![Captura de pantalla 2025-03-14 155743](https://github.com/user-attachments/assets/3fc6e81d-8f91-43ae-bdd3-f7b9900e190c)
+![Logo](https://github.com/user-attachments/assets/fdb4b1db-66ef-473b-bf8c-84aa6f43ea14)
 
 ## 2. Modelo Verbal Definido
 
