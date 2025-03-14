@@ -23,5 +23,5 @@ https://docs.github.com/en/get-started/using-github/github-flow
 - Crear una migración, un modelo y un controlador por cada clase. 
 - Se crean los modelos con el nombre de la clase en singular y las tablas (migraciones) en plural.
 
-### 3. Estructura del Proyecto
+## 3. Estructura del Proyecto
 - Seguir la estructura recomendada de Laravel
