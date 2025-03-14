@@ -13,10 +13,15 @@ https://docs.github.com/en/get-started/using-github/github-flow
 ---
 
 ## 2. Estándares de Código
-- Usar nombres claros para las variables
-- Las variables deben estar en ingles
-- Usar PascalCase para las clases
-- Usar camelCase para las variables
+- Usar nombres claros para las variables.
+- Las variables deben estar en ingles.
+- Usar PascalCase para las clases.
+- Usar camelCase para las variables.
+- Cada modelo debe tener un comentario indicando sus atributos.
+- Cada modelo debe tener getters y setters para sus atributos.
+- En las funciones del controlador hacer un diccionario "viewData" que contiene la información que se va a mandar a las vistas.
+- Crear una migración, un modelo y un controlador por cada clase. 
+- Se crean los modelos con el nombre de la clase en singular y las tablas (migraciones) en plural.
 
 ### 3. Estructura del Proyecto
 - Seguir la estructura recomendada de Laravel
