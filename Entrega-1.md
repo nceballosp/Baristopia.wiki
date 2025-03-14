@@ -1,4 +1,5 @@
 ## 1. Logo Equipo
+![image](https://github.com/user-attachments/assets/f5e5821d-3fd0-4616-9a1b-2cb2a4927d07)
 
 ## 2. Modelo Verbal Definido
 
