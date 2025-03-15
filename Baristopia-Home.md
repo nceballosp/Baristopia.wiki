@@ -1,7 +1,7 @@
 ![Logop](https://github.com/user-attachments/assets/acd1ecbf-cadd-404e-bd68-001697ae1dac)
 
 ## Descripción del Proyecto
-El proyecto consiste en el desarrollo de una plataforma digital dedicada a la venta de café y la creación de recetas personalizadas. Los usuarios podrán registrarse, ingresar productos para la venta (como café instantáneo y empaquetado) y compartir recetas de café con imágenes y descripciones detalladas. La plataforma servirá tanto para los amantes del café que deseen descubrir nuevas recetas como para pequeños vendedores que busquen comercializar sus productos dentro de un espacio especializado.
+El proyecto consiste en el desarrollo de una plataforma digital dedicada a la venta de café y la creación de recetas personalizadas. Los usuarios podrán registrarse, visualizar y comprar productos, como café instantáneo y empaquetado. También podrán compartir recetas de café con imágenes y descripciones detalladas. La plataforma servirá tanto para los amantes del café que deseen descubrir nuevas recetas como para pequeños vendedores que busquen comercializar sus productos dentro de un espacio especializado.
 
 ## Integrantes
 - Juan Jose Vaasquez Gomez
