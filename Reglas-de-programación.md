@@ -1,8 +1,5 @@
 ## 1. Control de Versiones
-- Usar la convención **GitHub Flow**:
-https://docs.github.com/en/get-started/using-github/github-flow
-  - `main`: Solo código estable en producción.
--Utilizar la siguiente estructura para los commits
+- Utilizar la siguiente estructura para los commits
   - `feature/nombre-feature`: Para cada nueva funcionalidad.
   - `fix/nombre-bug`: Para correcciones de errores.
   - `docs/nombre-documento`: Para cambios en la documentación.
