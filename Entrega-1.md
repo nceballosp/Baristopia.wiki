@@ -28,4 +28,4 @@ El proyecto tendrá varias funcionalidades clave:
 ![image](https://github.com/user-attachments/assets/ab16d920-fca5-42f6-8f55-23d3b0a32cd9)
 
 ## 4. Diagrama de Arquitectura
-![image](https://github.com/user-attachments/assets/28cc5232-ec3c-4f8b-89a3-ee222118508a)
+![image](https://github.com/user-attachments/assets/9f7458b4-8b43-437e-b238-d99d0bcd1b05)
