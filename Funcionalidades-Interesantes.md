@@ -26,7 +26,7 @@ if ($searchQuery)
 </div>
 ```
 
-### 3. Filtrar los productos por numero de compras:
+### 3. Ordenar los productos por numero de compras:
 
 
 ### 4. Botón para recomendarle un producto random al usuario: 
