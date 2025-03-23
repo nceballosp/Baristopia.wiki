@@ -1,9 +1,10 @@
 ## 1. Control de Versiones
-- Utilizar la siguiente estructura para los commits
-  - `feature/nombre-feature`: Para cada nueva funcionalidad.
-  - `fix/nombre-bug`: Para correcciones de errores.
-  - `docs/nombre-documento`: Para cambios en la documentación.
-  - `refactor/nombre-modulo`: Para mejorar código sin cambiar funcionalidad.
+- Utilizar la siguiente estructura para los commits (Todos los commits deben estar en inglés)
+  - `feature/feature-name`: Para cada nueva funcionalidad.
+  - `fix/bug-name`: Para correcciones de errores.
+  - `docs/document-name`: Para cambios en la documentación.
+  - `refactor/module-name`: Para mejorar código sin cambiar funcionalidad.
+
 
 - Todo código nuevo debe pasar por **revisión de código (PR obligatorio)**.
 
