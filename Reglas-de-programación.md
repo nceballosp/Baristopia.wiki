@@ -5,7 +5,6 @@
   - `docs/document-name`: Para cambios en la documentación.
   - `refactor/module-name`: Para mejorar código sin cambiar funcionalidad.
 
-
 - Todo código nuevo debe pasar por **revisión de código (PR obligatorio)**.
 
 
