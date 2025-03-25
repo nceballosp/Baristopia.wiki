@@ -4,7 +4,7 @@
 ## 2. Modelo Verbal Definido
 
 ### 2.1 Descripción del Proyecto 
-El proyecto consiste en el desarrollo de una plataforma digital dedicada a la venta de café y la creación de recetas personalizadas. Los usuarios podrán registrarse, visualizar y comprar productos, como café instantáneo y empaquetado. También podrán compartir recetas de café con imágenes y descripciones detalladas. 
+El proyecto consiste en el desarrollo de una plataforma digital dedicada a la venta de café y la creación de productos y recetas personalizadas. Los usuarios podrán registrarse, visualizar, crear y comprar productos, como café instantáneo y empaquetado. También podrán compartir recetas de café con imágenes y descripciones detalladas. 
 
 ### 2.2 Alcance
 El proyecto tendrá varias funcionalidades clave:
