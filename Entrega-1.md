@@ -25,7 +25,7 @@ El proyecto tendrá varias funcionalidades clave:
 - Se crea un espacio donde los usuarios pueden interactuar, comentar y valorar productos y recetas.
 
 ## 3. Diagrama de Clases
-![image](https://github.com/user-attachments/assets/d230878e-a5ae-44f8-905c-451d35f957f2)
+![image](https://github.com/user-attachments/assets/dc0dd057-b6d9-4c70-8a7f-386ecf63da1d)
 
 ## 4. Diagrama de Arquitectura
 ![image](https://github.com/user-attachments/assets/9f7458b4-8b43-437e-b238-d99d0bcd1b05)
