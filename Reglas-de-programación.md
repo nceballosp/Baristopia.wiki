@@ -10,22 +10,26 @@
 
 ## 2. Estándares de Código
 ### Controladores
-- En las funciones hacer un diccionario "`viewData`" que contiene la información que se va a mandar a las vistas.
-- Crear un controlador por cada clase.
+- En las funciones que retornan vistas hacer un diccionario "`viewData`" que contiene la información que se va a mandar a las vistas.
 - Nunca hacer un "`echo`" o "`dd()`".
 - Usar los modelos para hacer consultas a la base de datos.
 
-### Modelos y Migraciones
+### Modelos 
 - Cada modelo debe tener un comentario indicando sus atributos.
-- Cada modelo debe tener `getters` y `setters` para sus atributos.
+- Cada modelo debe tener `getters` y `setters` para sus atributos (Los atributos "id", "created_at" y "updated_at" no se les debe hacer setter).
 - Se crean los modelos con el nombre de la clase en singular y las tablas (migraciones) en plural.
-- Crear una migración y un modelo por cada clase. 
+- Crear un modelo por cada clase. 
 - Usar "`fillable`" o "`guarded`" para definir los campos que se pueden asignar.
 - Hacer una función "`validate()`" para los atributos que tienen alguna restricción.
+
+### Migraciones
+- Se crean los modelos con el nombre de la clase en singular y las tablas (migraciones) en plural.
+- Crear una migración por cada clase. 
 
 ### Vistas
 - Toda vista debe extender del layout app (`app.blade.php`).
 - Todas las vistas deben ser archivos `.blade.php`.
+- No usar tags php.
 - Evitar escribir consultas a la base de datos.
 
 ### Rutas
