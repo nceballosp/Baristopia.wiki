@@ -11,7 +11,7 @@
 ## 2. Estándares de Código
 ### Controladores
 - En las funciones que retornan vistas hacer un diccionario "`viewData`" que contiene la información que se va a mandar a las vistas.
-- Nunca hacer un "`echo`" o "`dd()`".
+- No tener textos quemados, usar lang.
 - Usar los modelos para hacer consultas a la base de datos.
 
 ### Modelos 
@@ -31,6 +31,7 @@
 - Todas las vistas deben ser archivos `.blade.php`.
 - No usar tags php.
 - Evitar escribir consultas a la base de datos.
+- No tener textos quemados, usar lang.
 
 ### Rutas
 - Crear todas las rutas de la forma `string-based`.
