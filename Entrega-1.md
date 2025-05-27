@@ -26,6 +26,7 @@ El proyecto tendrá varias funcionalidades clave:
 
 ## 3. Diagrama de Clases
 ![image](https://github.com/user-attachments/assets/39e8127d-a51b-4f4d-92fe-4dd0554c0c6f)
+[Diagramas](https://drive.google.com/file/d/1Hyy1ehp12vsCUt_uLvLYB56VzDunvpRe/view?usp=sharing)
 
 ## 4. Diagrama de Arquitectura
-![image](https://github.com/user-attachments/assets/9f7458b4-8b43-437e-b238-d99d0bcd1b05)
+[Diagramas](https://drive.google.com/file/d/1Hyy1ehp12vsCUt_uLvLYB56VzDunvpRe/view?usp=sharing)
